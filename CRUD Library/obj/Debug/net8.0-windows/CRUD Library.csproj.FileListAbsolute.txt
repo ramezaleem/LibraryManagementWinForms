@@ -1,0 +1,32 @@
+E:\خالد السعدني - Learning\CRUD Library\CRUD Library\bin\Debug\net8.0-windows\CRUD Library.exe
+E:\خالد السعدني - Learning\CRUD Library\CRUD Library\bin\Debug\net8.0-windows\CRUD Library.deps.json
+E:\خالد السعدني - Learning\CRUD Library\CRUD Library\bin\Debug\net8.0-windows\CRUD Library.runtimeconfig.json
+E:\خالد السعدني - Learning\CRUD Library\CRUD Library\bin\Debug\net8.0-windows\CRUD Library.dll
+E:\خالد السعدني - Learning\CRUD Library\CRUD Library\bin\Debug\net8.0-windows\CRUD Library.pdb
+E:\خالد السعدني - Learning\CRUD Library\CRUD Library\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+E:\خالد السعدني - Learning\CRUD Library\CRUD Library\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+E:\خالد السعدني - Learning\CRUD Library\CRUD Library\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+E:\خالد السعدني - Learning\CRUD Library\CRUD Library\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+E:\خالد السعدني - Learning\CRUD Library\CRUD Library\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+E:\خالد السعدني - Learning\CRUD Library\CRUD Library\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+E:\خالد السعدني - Learning\CRUD Library\CRUD Library\obj\Debug\net8.0-windows\CRUD Library.csproj.AssemblyReference.cache
+E:\خالد السعدني - Learning\CRUD Library\CRUD Library\obj\Debug\net8.0-windows\CRUD_Library.Create.resources
+E:\خالد السعدني - Learning\CRUD Library\CRUD Library\obj\Debug\net8.0-windows\CRUD Library.csproj.GenerateResource.cache
+E:\خالد السعدني - Learning\CRUD Library\CRUD Library\obj\Debug\net8.0-windows\CRUD Library.GeneratedMSBuildEditorConfig.editorconfig
+E:\خالد السعدني - Learning\CRUD Library\CRUD Library\obj\Debug\net8.0-windows\CRUD Library.AssemblyInfoInputs.cache
+E:\خالد السعدني - Learning\CRUD Library\CRUD Library\obj\Debug\net8.0-windows\CRUD Library.AssemblyInfo.cs
+E:\خالد السعدني - Learning\CRUD Library\CRUD Library\obj\Debug\net8.0-windows\CRUD Library.csproj.CoreCompileInputs.cache
+E:\خالد السعدني - Learning\CRUD Library\CRUD Library\obj\Debug\net8.0-windows\CRUD Lib.F0A2DDB1.Up2Date
+E:\خالد السعدني - Learning\CRUD Library\CRUD Library\obj\Debug\net8.0-windows\CRUD Library.dll
+E:\خالد السعدني - Learning\CRUD Library\CRUD Library\obj\Debug\net8.0-windows\refint\CRUD Library.dll
+E:\خالد السعدني - Learning\CRUD Library\CRUD Library\obj\Debug\net8.0-windows\CRUD Library.pdb
+E:\خالد السعدني - Learning\CRUD Library\CRUD Library\obj\Debug\net8.0-windows\CRUD Library.genruntimeconfig.cache
+E:\خالد السعدني - Learning\CRUD Library\CRUD Library\obj\Debug\net8.0-windows\ref\CRUD Library.dll
+E:\خالد السعدني - Learning\CRUD Library\CRUD Library\obj\Debug\net8.0-windows\CRUD_Library.Delete.resources
+E:\خالد السعدني - Learning\CRUD Library\CRUD Library\obj\Debug\net8.0-windows\CRUD_Library.Update.resources
+E:\خالد السعدني - Learning\CRUD Library\CRUD Library\obj\Debug\net8.0-windows\CRUD_Library.Read.resources
+E:\خالد السعدني - Learning\CRUD Library\CRUD Library\obj\Debug\net8.0-windows\CRUD_Library.DataBinding.resources
+E:\خالد السعدني - Learning\CRUD Library\CRUD Library\obj\Debug\net8.0-windows\CRUD_Library.CRUDStoredProcedure.resources
+E:\خالد السعدني - Learning\CRUD Library\CRUD Library\obj\Debug\net8.0-windows\CRUD_Library.Properties.Resources.resources
+E:\خالد السعدني - Learning\CRUD Library\CRUD Library\obj\Debug\net8.0-windows\CRUD_Library.ComboBoxGetData.resources
+E:\خالد السعدني - Learning\CRUD Library\CRUD Library\obj\Debug\net8.0-windows\CRUD_Library.BackUpDbButton.resources
